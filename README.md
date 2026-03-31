@@ -1,93 +1,82 @@
-# 🕵️‍♂️ FORENSIC X: Tier-4 AI Forensic Command Center
+# 💀 FORENSIC X: Tier-4 Digital Forensic AI Command Center
 
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![PyQt6](https://img.shields.io/badge/UI-PyQt6-orange.svg)](https://www.riverbankcomputing.com/software/pyqt/)
-[![AI Orchestration](https://img.shields.io/badge/AI-Ollama%20/%20Llama3-red.svg)](https://ollama.ai/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Status](https://img.shields.io/badge/STATUS-OPERATIONAL-green?style=for-the-badge&logo=opsgenie)
+![Security](https://img.shields.io/badge/SECURITY-ULTRA_BLACK_OPS-orange?style=for-the-badge)
+![License](https://img.shields.io/badge/LICENSE-MIT-blue?style=for-the-badge)
 
-**FORENSIC X** is an ultra-high-performance, BlackOps-themed Digital Forensics and Incident Response (DFIR) platform. Designed as a "Glass Cockpit" for investigators, it integrates advanced AI orchestration with a comprehensive suite of professional forensic tools.
-
----
-
-## 🚀 Key Evolutionary Features
-
-### 🧠 The Neural Hub (Multi-Agent Orchestration)
-Unlike standard forensic tools, FORENSIC X features a **Collaborative Multi-Agent System**.
-- **Commander:** High-level strategic planning and user interface.
-- **Technician:** Deep-dive technical analysis and low-level system interaction.
-- **Profiler:** Behavioral analysis and pattern recognition.
-- **Threat Intel:** Real-time correlation with known IOCs (Indicators of Compromise).
-
-### 🔍 Advanced Forensic Toolsuite
-- **File Carving (Engineered for Scale):** Stream-based recovery (1MB chunks) for carving JPEG, PNG, and WAV files from massive disk images without memory exhaustion.
-- **Steganalysis:** Integrated LSB (Least Significant Bit) detection and extraction for images and audio.
-- **Registry Hunter:** Deep-scan of HKLM/HKCU hives for persistence mechanisms (RunKeys) and user activity (MRU).
-- **Memory Forensics:** Native Volatility 3 integration for RAM dump analysis.
-- **Network Intelligence:** Real-time packet sniffing and BPF filtering using Scapy/Npcap.
-
-### 🛡️ Enterprise-Grade Integrations
-- **SIFT Workstation Bridge:** Asynchronous execution of `Plaso (log2timeline)`, `SleuthKit (TSK)`, and `RegRipper` via a non-blocking worker architecture.
-- **Malware Analysis Sandbox:** Direct connectors for **Cuckoo Sandbox** and **Remnux** for static/dynamic malware triage.
-- **Sysinternals Suite:** Automated launching and monitoring of professional Windows internals tools.
+**FORENSIC X** is a high-performance, AI-driven digital forensics platform designed for rapid artifact extraction, behavioral profiling, and incident response. Featuring a futuristic "Glass Cockpit" HUD UI, it integrates multi-agent AI orchestration with a comprehensive suite of professional forensic tools.
 
 ---
 
-## 🎨 Visual Identity: The "BlackOps" HUD
-The application features a cinematic, high-fidelity UI built for 24/7 SOC operations:
-- **Glass Cockpit Aesthetic:** Semi-transparent, blurred surfaces with neon-amber highlights.
-- **Neural Hub Visualization:** Animated nodes representing AI agent thought processes.
-- **Jarvis Animation:** Real-time feedback for voice processing and system state.
+## ⚡ MISSION CAPABILITIES
+
+### 🤖 Neural Hub & AI Orchestration
+*   **Multi-Agent Conference Room:** Collaborative analysis between specialized AI personas (Commander, Technician, Analyst, Profiler).
+*   **Holographic Response Cards:** Dynamic, AI-generated insights for rapid case assessment.
+*   **Autonomous Tool Execution:** AI-driven selection and execution of forensic modules based on investigation needs.
+
+### 🔍 Forensic Toolsuite
+*   **Host Artifacts:** USB History, Registry Hunter, Event Log Explorer, Process Inspector.
+*   **Network Intelligence:** Real-time Packet Sniffer, SIFT-integrated connection management.
+*   **Mobile Forensics:** AXIOM Parser, Chip-Off Decoder, Oxygen Bridge, UFED Loader integration.
+*   **Malware Analysis:** Cuckoo Sandbox submission, REMnux static analysis, and YARA-based signature scanning.
+*   **Deep Carving:** Stream-based file carving for large-scale data recovery without memory exhaustion.
+
+### 🖥️ Tactical HUD Interface
+*   **Glass Cockpit Aesthetic:** Semi-transparent UI with high-contrast amber/orange neon glow.
+*   **Real-time Monitoring:** Live telemetry for filesystem changes, registry modifications, and system resources.
+*   **Case Management:** Automated HTML report generation with full chain-of-custody logging.
 
 ---
 
-## 🛠️ Installation & Setup
+## 🛠️ DEPLOYMENT INSTRUCTIONS
 
-### Prerequisites
-- **Python 3.9+**
-- **Ollama:** Local LLM server running `llama3`.
-- **Npcap:** Required for Packet Sniffer functionality.
-- **Tesseract OCR:** Required for OCR Tool (must be in system PATH).
+### 1. Prerequisites
+Ensure the following are installed on your workstation:
+*   **Python 3.10+**
+*   **Ollama:** [Download here](https://ollama.com/) (Required for AI Agent).
+*   **Npcap:** [Download here](https://npcap.com/) (Required for Packet Sniffer).
+*   **Tesseract OCR:** [Download here](https://github.com/tesseract-ocr/tesseract) (Required for OCR Tool).
 
-### Quick Start
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/yourusername/forensic-x.git
-   cd forensic-x
-   ```
+### 2. Neural Setup (Ollama)
+Initialize the AI model for the Command Center:
+```bash
+ollama run llama3
+```
 
-2. **Setup Virtual Environment:**
-   ```bash
-   python -m venv venv
-   .\venv\Scripts\activate
-   ```
+### 3. Installation
+Clone the repository and initialize the tactical environment:
+```bash
+git clone https://github.com/Snann-n/FORENSIC-X.git
+cd FORENSIC-X
+python -m venv venv
+source venv/bin/activate  # On Windows: .\venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-3. **Install Dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Launch the Command Center:**
-   ```bash
-   python main.py
-   ```
+### 4. Configuration
+Create your configuration file from the provided template:
+```bash
+cp config_template.json config.json
+```
+Edit `config.json` to include your API keys (Gemini, Groq) and point to your local Ollama instance.
 
 ---
 
-## 📂 System Architecture
-```text
-FORENSIC X/
-├── ai/                 # Multi-Agent Logic & LLM Integration
-├── core/               # Case Management, Data Bus, & Reporting
-├── monitor/            # Real-time System & Registry Watchers
-├── tools/              # Forensic Engines (Carver, Hasher, Steg)
-├── ui/                 # PyQt6 "Glass Cockpit" & HUD Components
-├── voice/              # Wake-Word & TTS/STT Engines
-└── assets/             # Cinematic HUD Media & Fonts
+## 🚀 EXECUTION
+To launch the Command Center:
+```bash
+python main.py
 ```
 
 ---
 
-## ⚖️ Ethics & Compliance
-*FORENSIC X is intended for professional digital forensic investigation, security research, and educational purposes. Always ensure you have explicit authorization before performing forensic analysis on any system or storage media.*
+## ⚠️ FORENSIC INTEGRITY WARNING
+> **ATTENTION:** This system is capable of interacting with live system artifacts. Always ensure you are working within a legally authorized scope. Any action taken by the AI agent should be validated to preserve the integrity of the evidence and the chain of custody.
 
-**Developed by the FORENSIC X Task Force.**
+---
+
+## 📜 LICENSE
+Distributed under the **MIT License**. See `LICENSE` for more information.
+
+**[INTERNAL USE ONLY - TIER 4 ACCESS REQUIRED]**
