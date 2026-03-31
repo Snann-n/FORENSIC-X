@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0078b8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00e6ff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- top-left angled corner -->
+  <g filter="url(#glow)">
+    <path d="M10 90 L10 10 L90 10" fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+  </g>
+
+  <!-- top-right -->
+  <g transform="translate(422,0)" filter="url(#glow)">
+    <path d="M10 90 L10 10 L90 10" fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+  </g>
+
+  <!-- bottom-left -->
+  <g transform="translate(0,422)" filter="url(#glow)">
+    <path d="M10 90 L10 10 L90 10" fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" transform="rotate(180 45 45)"/>
+  </g>
+
+  <!-- bottom-right -->
+  <g transform="translate(422,422)" filter="url(#glow)">
+    <path d="M10 90 L10 10 L90 10" fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" transform="rotate(180 45 45)"/>
+  </g>
+</svg>

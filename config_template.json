@@ -1,0 +1,11 @@
+{
+  "api_keys": {
+    "gemini": "YOUR_GEMINI_API_KEY_HERE"
+  },
+  "ollama_config": {
+    "host": "http://localhost:11434",
+    "planning_model": "llama3:8b",
+    "conversational_model": "llama3:8b"
+  },
+  "sysinternals_suite_path": "SysinternalsSuite"
+}

@@ -1,0 +1,16 @@
+PyQt6
+psutil
+scapy
+Pillow
+pytesseract
+watchdog
+requests
+pyttsx3
+SpeechRecognition
+PyAudio
+piper-tts
+simpleaudio
+scikit-learn
+pandas
+yara-python
+pefile

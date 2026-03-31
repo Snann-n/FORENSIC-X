@@ -1,0 +1,131 @@
+/*
+    FORENSIC X - Advanced HUD Theme
+    Version: 3.0
+*/
+
+/* --- Global Settings --- */
+* {
+    color: #ffb86b; /* Amber */
+    font-family: "Consolas", "Dejavu Sans Mono", monospace;
+    background-color: transparent;
+    border: none;
+}
+
+/* --- Main Window with Background --- */
+QMainWindow#MainWindow {
+    background-image: url(assets/hud/main_background.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #05080a;
+}
+
+/* --- Main Panels (Glass Effect) --- */
+QDockWidget > QWidget, 
+QFrame#mainPanel,
+#BaseToolWindowContainer {
+    background-color: rgba(10, 18, 22, 0.85); /* Dark, semi-transparent glass */
+    border: 1px solid;
+    border-image: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #102035, stop:1 #ffb86b
+    ) 1;
+    border-radius: 4px;
+}
+
+QDockWidget::title {
+    background-color: rgba(255, 184, 107, 0.1);
+    color: #ffb86b;
+    padding: 6px;
+    font-weight: bold;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 184, 107, 0.4);
+}
+
+QMainWindow::separator {
+    background-color: rgba(255, 184, 107, 0.4);
+    width: 2px;
+    height: 2px;
+}
+
+/* --- Buttons --- */
+QPushButton {
+    background-color: transparent;
+    color: #ffb86b;
+    border: 1px solid rgba(255, 184, 107, 0.5);
+    padding: 8px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+QPushButton:hover {
+    background-color: rgba(255, 184, 107, 0.2);
+    border: 1px solid #ffb86b;
+    color: #f8f8f2; /* Brighter text on hover */
+}
+QPushButton:pressed {
+    background-color: rgba(255, 184, 107, 0.4);
+    border: 1px solid #ffb86b;
+}
+
+/* Style for active monitor buttons */
+QPushButton[active="true"] {
+    background-color: rgba(255, 184, 107, 0.25);
+    border: 1px solid #ffb86b;
+    color: #f8f8f2;
+}
+
+/* --- Text Input & Views --- */
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: rgba(10, 18, 22, 0.8);
+    color: #f0f0f0;
+    font-size: 14px;
+    border: 1px solid rgba(255, 184, 107, 0.3);
+    padding: 5px;
+    border-radius: 3px;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #ffb86b;
+    background-color: rgba(10, 18, 22, 0.95);
+}
+
+/* --- Scrollbars --- */
+QScrollBar:vertical {
+    background: rgba(0,0,0,0.3);
+    width: 12px;
+    margin: 0;
+}
+QScrollBar::handle:vertical {
+    background: #ffb86b;
+    min-height: 25px;
+    border-radius: 6px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* --- AI Chat Message Specifics --- */
+.user-message { color: #8be9fd; } /* Cyan */
+.ai-message { color: #f8f8f2; } /* Off-white */
+.commander-message { color: #ffb86b; } /* Amber */
+.analyst-message { color: #50fa7b; } /* Green */
+.strategist-message { color: #bd93f9; } /* Purple */
+.profiler-message { color: #ff79c6; } /* Pink */
+.technician-message { color: #ff5555; } /* Red */
+
+/* --- Specific Components --- */
+#navigation-sidebar {
+    background-color: rgba(10, 18, 22, 0.8);
+    border-right: 1px solid rgba(255, 184, 107, 0.4);
+}
+
+.sidebar-group-title {
+    color: #8be9fd; /* Cyan */
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid rgba(139, 233, 253, 0.2);
+}
+
+#ConferenceRoomWindow {
+    background-color: #05080a;
+}

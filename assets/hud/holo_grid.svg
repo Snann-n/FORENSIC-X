@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hex" patternUnits="userSpaceOnUse" width="86.6" height="100" patternTransform="scale(1)">
+      <path d="M43.3 0 L86.6 25 L86.6 75 L43.3 100 L0 75 L0 25 Z" fill="none" stroke="#0f3a5a" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#05212f" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#000000"/>
+  <rect width="100%" height="100%" fill="url(#hex)"/>
+  <rect width="100%" height="100%" fill="url(#gridFade)"/>
+</svg>
